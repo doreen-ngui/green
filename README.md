@@ -28,4 +28,14 @@ EcoRecycle is a mobile application developed in Android Studio to encourage sust
 1. Clone the repository:
    ```bash
    git clone https:https://github.com/Alex203maina/Greenpoint.git
-2. 
+2. Open the project in Android Studio
+3. Sync Gradle dependencies
+4. Add your Google Maps API key in local.properties or AndroidManifest.xml
+5. Run the app on an emulator or physical device
+
+ ### Usage
+1. Sign up or log in
+2. Use the map/search to find recycling centers
+3. Compare material prices
+4. Request a pickup
+5. Track and redeem rewards
